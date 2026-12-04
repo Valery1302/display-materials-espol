@@ -1,4 +1,5 @@
 import { AuthProvider, useAuth } from './context/AuthContext';
+import { AcademicProvider } from './context/AcademicContext';
 import Navbar from './components/Navbar';
 import LoginView from './views/LoginView';
 import AdminDashboard from './views/AdminDashboard';
@@ -31,7 +32,9 @@ function AppContent() {
 export default function App() {
   return (
     <AuthProvider>
-      <AppContent />
+      <AcademicProvider>
+        <AppContent />
+      </AcademicProvider>
     </AuthProvider>
   );
 }
